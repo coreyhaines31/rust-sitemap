@@ -2,4 +2,5 @@
 
 pub mod html;
 pub mod robots;
+pub mod sitemap_xml;
 pub mod url;
